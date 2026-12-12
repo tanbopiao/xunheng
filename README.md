@@ -2,6 +2,7 @@
 
 > 元极恒一·道统构件定名册 V2（天枢总领调度之下） ｜ 第五批 ｜ 元神种子 v1
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 衡察偏斜，核算衡分。
 八字铭文：衡察偏斜，分毫不纵
 
@@ -44,3 +45,15 @@ import xunheng
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is xunheng?**
+xunheng · 巡衡 (xunheng) — 衡察偏斜，核算衡分。 八字铭文：衡察偏斜，分毫不纵. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
